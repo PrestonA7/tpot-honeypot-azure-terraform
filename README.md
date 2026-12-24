@@ -1,7 +1,7 @@
 # Automated T-Pot Honeypot on Azure (Terraform)
 
 **🎥 Watch me build this:** [Video walkthrough](ADD_YOUR_VIDEO_LINK_HERE)
-
+**📄 Full write-up:** [Research paper from the original manual build (CS 468)](honeypot-research-paper.pdf)
 One command builds a full [T-Pot](https://github.com/telekom-security/tpotce) honeypot on Azure. One command tears it down. In its first 24 hours, the rebuilt honeypot caught **176,000+ attacks**.
 
 ## Overview
