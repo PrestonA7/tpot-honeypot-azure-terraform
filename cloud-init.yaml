@@ -1,0 +1,15 @@
+#cloud-config
+package_update: true
+package_upgrade: true
+packages:
+  - git
+  - curl
+
+runcmd:
+  - [ bash, -c, "sudo -u ${admin_username} -H bash -c 'cd ~ && git clone https://github.com/telekom-security/tpotce && cd tpotce && ./install.sh -s -t h -u ${web_user} -p ${web_password}' > /var/log/tpot-install.log 2>&1" ]
+
+power_state:
+  mode: reboot
+  message: "T-Pot install finished, rebooting"
+  timeout: 30
+  condition: true
