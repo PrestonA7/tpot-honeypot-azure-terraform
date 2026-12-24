@@ -12,7 +12,7 @@ One command builds a full [T-Pot](https://github.com/telekom-security/tpotce) ho
 
 ## Architecture
 
-![Architecture diagram](architecture.png)
+![Architecture diagram](architecture.drawio.png)
 
 | Resource | Name | Key settings |
 |---|---|---|
